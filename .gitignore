@@ -1,0 +1,19 @@
+# Залежності
+node_modules/
+.pnp
+.pnp.js
+
+# Збірка
+dist/
+build/
+
+# Локальні змінні (паролі до бази даних)
+.env
+.env.local
+.env.development.local
+
+# Логи та системні файли
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store

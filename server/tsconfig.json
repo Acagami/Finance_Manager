@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+
+    "verbatimModuleSyntax": false,
+    "isolatedModules": true,
+    "sourceMap": true,                 /* Дозволяє бачити оригінальний TS код при дебагу */
+    "allowJs": true                    /* На випадок, якщо знадобиться підключити JS файл */
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
+}
